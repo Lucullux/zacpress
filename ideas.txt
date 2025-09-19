@@ -1,0 +1,13 @@
+- it might be cool to have templates for pages/posts be similar to .yaml files. I would need to build
+an interpreter for this, but it would be cool to have a template like this:
+
+***
+- title = "My Title"
+- date = "^date"
+- tags = <tag1, tag2, tag3>
+- author = "My Name"
+- content = "Post content here"
+***
+
+This would actually probably be a waste of time, because how could you turn this into actual HTML? 
+Yeah, pointless.
